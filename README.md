@@ -37,3 +37,8 @@ Method references: [ROOT Landau–Gaussian fit](https://root.cern/doc/master/lan
 - [Controller and operator guide](janus/README.md)
 - [Portable first-party controller](janus/controller.py)
 - [NeoLattice Autonomous Lab](https://neolattice-autonomous-lab.nandux-6751.chatgpt.site) for run monitoring
+
+## Scan references
+
+- [Fixed-voltage gain and fixed-gain bias scans](analysis/scans/README.md)
+- [Headless workflow and installed JANUS build](janus/headless-reference.md)

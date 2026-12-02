@@ -1,0 +1,16 @@
+{
+  "product": "CAEN JANUS 5.0.4 / FERSlib 2.2.5",
+  "source_patch_commit": "e808cce8de7909c41c39c5ae48306622bed07213",
+  "patch_path": "file-finalization/janus-file-finalization.patch",
+  "patch_sha256": "86749938b2991624813bbd94e58b143013b73665e38473276b577a46655f403e",
+  "observed_executable_sha256": "287e91d73b3965fcf60a3716ca73116a4fde865ea4e82e5a7c0f8b0c92687eca",
+  "observed_ferslib_sha256": "31009ec6e4c8541445e6f0bb84855d9c887d3263fbc762441df8a9c2d9b66c32",
+  "same_bench_observation_utc": "2026-12-02",
+  "local_first_party_versions_sha256": {
+    "gain_recovery": "49b2b1ff84ab8d304f139f206006493e917e10979561b7f91154ded62e9c9d44",
+    "bias_resume": "02829b44c1c8eabefb4c792818325f29063d0d00a40619a9b961aead8bdba2bc",
+    "supervisor": "6275b0bb8cccd7c90575c542eee154d665fd070562ada715152659ed008645dd",
+    "core_headless": "f4104e4027a1448e6ab157fad4bebc9385989d6c99e02632821d5e0bc4f58c7b",
+    "bench_pair_wrapper": "5a0bbe4adf6efd93f534bfc430f8d6a568746d66d535b66decdb4965080119f4"
+  }
+}
